@@ -13,8 +13,26 @@ impl Vector {
     }
 }
 
-fn main() {
-    let vector = Vector::new(100.0, 200.0, 300.0);
+struct Satellite {
+    position: Vector,
+    velocity: Vector,
+}
 
-    println!("x: {}, y: {}, z: {}", vector.x, vector.y, vector.z);
+impl Satellite {
+    fn new(position: Vector, velocity: Vector) -> Self {
+        Self { position, velocity }
+    }
+}
+
+fn main() {
+    let satellite = Satellite::new(Vector::new(0.0, 0.0, 0.0), Vector::new(0.0, 0.0, 0.0));
+
+    println!(
+        "Position x: {}, Position y: {}, Position z: {}",
+        satellite.position.x, satellite.position.y, satellite.position.z
+    );
+    println!(
+        "Velocity x: {}, Velocity y: {}, Velocity z: {}",
+        satellite.velocity.x, satellite.velocity.y, satellite.velocity.z
+    );
 }
