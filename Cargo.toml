@@ -3,4 +3,8 @@ name = "satellite-conjunction"
 version = "0.1.0"
 edition = "2024"
 
+[lints.rust]
+unsafe_code = "forbid"
+unstable_features = "forbid"
+
 [dependencies]
