@@ -1,5 +1,5 @@
 [package]
-name = "satellite-conjunction"
+name = "satellite-conjunction-rust"
 version = "0.1.0"
 edition = "2024"
 
